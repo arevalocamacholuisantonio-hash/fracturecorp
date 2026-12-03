@@ -31,6 +31,9 @@ Plataforma de trazabilidad y almacenamiento de datos de productos utilizados en 
 - `dotnet ef database update --project fracturecorp`
 - `dotnet run --project fracturecorp`
 
+# web creada por Luis Antonio Arévalo Camacho
+
 # Logo creado por David Felipe Hernández
+
 
 

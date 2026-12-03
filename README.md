@@ -33,4 +33,4 @@ Plataforma de trazabilidad y almacenamiento de datos de productos utilizados en 
 
 # Logo creado por David Felipe Hernández
 
-<img width="810" height="812" alt="image" src="https://github.com/user-attachments/assets/17cc6358-154b-49a1-9593-b2c9baf5d230" />
+

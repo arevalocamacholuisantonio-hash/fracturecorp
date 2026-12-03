@@ -1,0 +1,17 @@
+﻿## Compilados y cache de VS
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+wwwroot/adjuntos/*
+!wwwroot/adjuntos/.gitkeep
+wwwroot/firmas/*
+!wwwroot/firmas/.gitkeep
+wwwroot/pdfs/*
+!wwwroot/pdfs/.gitkeep
+*.zip
+Thumbs.db
+.DS_Store
